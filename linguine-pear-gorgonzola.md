@@ -1,7 +1,7 @@
 ---
 serves: 4
 prep: 20 min
-cook: 15 min
+cook: 30 min
 tags: [Italian, vegetarian]
 ---
 
@@ -34,7 +34,7 @@ Linguine in a silky caramelized-pear purée melted together with Gorgonzola, fin
 
    * Peel and core the pears, then cut into 1 cm cubes.
    * Heat the olive oil and half of the butter in a pan.
-   * Add the pears and a pinch of salt. Sauté for 5–6 minutes until well caramelized.
+   * Add the pears and a pinch of salt. Sauté for 15–20 minutes until well caramelized.
    * Set aside a few spoonfuls of pear cubes for garnish.
 
 3. **Blend the Purée:**
